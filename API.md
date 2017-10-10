@@ -11,8 +11,8 @@ Example:
 ```
 
 ### Required Fields
-<a name="test"/>
 **test** - This is the ID of the checker you want to test against. Some examples are:
+
 ```
 acdd 
 acdd:1.1
