@@ -14,11 +14,11 @@ Example:
 **test** - This is the ID of the checker you want to test against. Some examples are:
 
 ```
-acdd 
+acdd:1.3
 acdd:1.1
-cf
+cf:1.6
 gliderdac
-ioos:latest
+ioos:1.1
 ncei-grid:1.1
 ncei-point
 ncei-profile-incomplete
