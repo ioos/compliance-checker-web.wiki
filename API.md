@@ -7,7 +7,7 @@ Build a GET request to return the results of a IOOS compliance checker run.
 
 Example:
 ```
-/api/run?report_format=html&test=cf:1.6&url=https://chlthredds.erdc.dren.mil/thredds/dodsC/frf/oceanography/ctd/eop-ctd/2014/FRF-ocean_ctd_eop-ctd_201405.nc
+/api/run?report_format=html&test=acdd&url=https://chlthredds.erdc.dren.mil/thredds/dodsC/frf/oceanography/ctd/eop-ctd/2014/FRF-ocean_ctd_eop-ctd_201405.nc
 ```
 
 ### Required Fields
